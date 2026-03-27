@@ -10,7 +10,7 @@ function inicializarAplicacion() {
     const slider = document.getElementById('cantidadValores');
     const cantidadTexto = document.getElementById('cantidadTexto');
 
-    const faviconManager = new FaviconManager('./assets/img/favicon.png');
+    const faviconManager = new FaviconManager('./assets/img/logooo.png');
     faviconManager.cargarFavicon();
 
     const datosChart = new DatosChart(Number(slider.value));
