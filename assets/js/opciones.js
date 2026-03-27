@@ -8,7 +8,7 @@ export class OpcionesChart {
                 fontSize: 24,
                  bold: true,
                 italic: false,
-                fontName: 'Arial'
+                fontName: 'Inter'
             },
 
             tooltip: {
